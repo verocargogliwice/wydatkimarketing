@@ -954,12 +954,12 @@
       "typ": "Stały",
       "vat": 23,
       "netto": 170400,
-      "nettoM": 14200,
+      "nettoM": 13107.69,
       "brutto": 209592,
       "nr": "",
-      "dateFrom": "2026-02-01",
+      "dateFrom": "2026-01-01",
       "dateTo": "2027-01-31",
-      "months": 12
+      "months": 13
     },
     {
       "id": 1014,
