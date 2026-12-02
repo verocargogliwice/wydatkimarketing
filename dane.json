@@ -1,6 +1,20 @@
 {
   "expenses": [
     {
+      "id": 1796198640941,
+      "rok": "2026",
+      "data": "2026-11-30",
+      "opis": "Torby i organizery",
+      "firma": "Gratisownia",
+      "spolka": "verocargo power zielińska",
+      "kat": "Branding",
+      "typ": "Jednorazowy",
+      "vat": 23,
+      "netto": 8063.52,
+      "brutto": 9918.13,
+      "nr": "FVAT 3934/2026"
+    },
+    {
       "id": 1795441176270,
       "rok": "2026",
       "data": "2026-11-23",
