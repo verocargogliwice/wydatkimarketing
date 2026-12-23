@@ -1,6 +1,24 @@
 {
   "expenses": [
     {
+      "id": 1798022905650,
+      "rok": "2026",
+      "data": "2026-01-01",
+      "opis": "Wenet – abonament",
+      "firma": "Wenet",
+      "spolka": "verocargo sp. z o.o.",
+      "kat": "Digital",
+      "typ": "Subskrypcja",
+      "vat": 23,
+      "netto": 4,
+      "nettoM": 1,
+      "brutto": 4.92,
+      "nr": "",
+      "dateFrom": "2026-04-01",
+      "dateTo": "2026-07-30",
+      "months": 4
+    },
+    {
       "id": 1796894935814,
       "rok": "2026",
       "data": "2026-12-08",
