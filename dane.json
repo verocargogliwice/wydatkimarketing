@@ -825,24 +825,6 @@
       "months": 12
     },
     {
-      "id": 1006,
-      "rok": "2026",
-      "data": "2026-01-01",
-      "opis": "Victoria Pilchowice – abonament sponsorski do końca Lipca",
-      "firma": "Victoria Pilchowice",
-      "spolka": "verocargo power zielińska",
-      "kat": "Sponsoring",
-      "typ": "Stały",
-      "vat": 0,
-      "netto": 7000,
-      "nettoM": 1000,
-      "brutto": 7000,
-      "nr": "",
-      "dateFrom": "2026-01-01",
-      "dateTo": "2026-07-31",
-      "months": 7
-    },
-    {
       "id": 1007,
       "rok": "2026",
       "data": "2026-01-01",
